@@ -1,0 +1,61 @@
+.buttn{
+margin-top: 20%;
+margin-left: 49%;
+height: 100px;
+width: 100px;
+background-color: transparent;
+border: none;
+}
+.main{
+height: 900px;
+width:1450px ;
+background-color: rgb(19, 40, 40);
+}
+.t{
+    color: whitesmoke;
+    text-decoration: none;
+font-size: 50px;
+white-space: nowrap;
+
+}
+
+.pp{
+width: 200px; 
+height: 200px;
+
+
+}
+.png{
+height: 300px;
+width: 300px;
+
+
+}
+.sss{
+margin-left: 650px;
+white-space: nowrap;
+color: blue;
+justify-content: end;
+bottom: 0;
+left: 0;
+position: fixed;
+}
+
+@media (max-width:450px) {
+
+.main{
+width: 390px;
+height: 700px; ;
+
+
+
+
+}
+
+.t{
+font-size: 20px;
+
+}
+
+
+}
